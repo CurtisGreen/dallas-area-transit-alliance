@@ -31,7 +31,7 @@ type Article = {
 };
 
 export const getSubstackArticles = async (name: string, count: number) => {
-  const url = `https://substackapi.com/api/feeds/${name}.substack.com?limit=${count}&sort=new`;
+  const url = `https://supascribe.com/api/feeds-v2/${name}.substack.com?limit=${count}&sort=new`;
   try {
     const data = await fetch(url, { next: { revalidate: 0 } });
     const articles: Article[] = await data.json();
