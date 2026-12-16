@@ -16,7 +16,7 @@ type PublishedByLine = {
 type Article = {
   title: string; //"Day One of Strong Towns National Gathering 2025";
   slug: string; //"day-one-of-strong-towns-national";
-  post_date: string; // "Jun 11";
+  post_date: string; // "2026-12-16T14:02:53.045Z";
   canonical_url: string; // "https://dallasurbanists.substack.com/p/day-one-of-strong-towns-national";
   reactions: object; //{ "❤": 10 };
   subtitle: string; // "Urbanists from Dallas, TX traveled to Providence, RI for annual gathering of Strong Towns advocates. Here's how our first day went!";

@@ -58,7 +58,12 @@ export const SubstackFeed = async () => {
                       {post.publishedBylines[0]?.name ||
                         "Dallas Area Transit Alliance"}
                     </div>
-                    <div>{post.post_date}</div>
+                    <div>
+                      {new Date(post.post_date).toLocaleDateString("en-US", {
+                        day: "numeric",
+                        month: "short",
+                      })}
+                    </div>
                   </div>
                 </Link>
               </div>
