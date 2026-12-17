@@ -16,7 +16,7 @@ type PublishedByLine = {
 type Article = {
   title: string; //"Day One of Strong Towns National Gathering 2025";
   slug: string; //"day-one-of-strong-towns-national";
-  post_date: string; // "Jun 11";
+  post_date: string; // "2026-12-16T14:02:53.045Z";
   canonical_url: string; // "https://dallasurbanists.substack.com/p/day-one-of-strong-towns-national";
   reactions: object; //{ "❤": 10 };
   subtitle: string; // "Urbanists from Dallas, TX traveled to Providence, RI for annual gathering of Strong Towns advocates. Here's how our first day went!";
@@ -31,7 +31,7 @@ type Article = {
 };
 
 export const getSubstackArticles = async (name: string, count: number) => {
-  const url = `https://substackapi.com/api/feeds/${name}.substack.com?limit=${count}&sort=new`;
+  const url = `https://supascribe.com/api/feeds-v2/${name}.substack.com?limit=${count}&sort=new`;
   try {
     const data = await fetch(url, { next: { revalidate: 0 } });
     const articles: Article[] = await data.json();
