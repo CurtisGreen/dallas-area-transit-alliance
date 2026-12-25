@@ -15,7 +15,7 @@ export default function Index() {
       </div>
       <ul className="mb-16 md:mb-12 text-lg">
         <li className="mb-1">
-          Tyler Wright, Interim President,{" "}
+          Tyler Wright, President,{" "}
           <u>
             <a href="mailto:president@ridewithdata.org" target="_blank">
               Email
@@ -23,7 +23,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          Tyler Wright, Vice President,{" "}
+          Madison McNair, Vice President,{" "}
           <u>
             <a href="mailto:vp@ridewithdata.org" target="_blank">
               Email
@@ -31,7 +31,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          Alexander Dunn, Secretary,{" "}
+          Qui Le, Secretary,{" "}
           <u>
             <a href="mailto:secretary@ridewithdata.org" target="_blank">
               Email
@@ -56,7 +56,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          Chelsea Limboy, Community Outreach Chair,{" "}
+          Muhilian Selvaa, Community Outreach Chair,{" "}
           <u>
             <a
               href="mailto:community-outreach@ridewithdata.org"
@@ -67,7 +67,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          Qui Le, Event Planning Chair,{" "}
+          Colin Wong, Event Planning Chair,{" "}
           <u>
             <a href="mailto:events@ridewithdata.org" target="_blank">
               Email
@@ -75,7 +75,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          David Yaqubian, External Affairs Chair,{" "}
+          Alexander Dunn, External Affairs Chair,{" "}
           <u>
             <a href="mailto:external-affairs@ridewithdata.org" target="_blank">
               Email
@@ -91,7 +91,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          Keun Lee, Policy Research Chair,{" "}
+          Patric Morgan, Policy Research Chair,{" "}
           <u>
             <a href="mailto:policy-research@ridewithdata.org" target="_blank">
               Email
