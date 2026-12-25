@@ -56,7 +56,7 @@ export function Footer() {
                 Code of Conduct
               </FooterLink>
               <FooterLink href="/contact">Contact</FooterLink>
-              <FooterLink href="/logos/data-logos.zip">Media Kit</FooterLink>
+              <FooterLink href="/media">Media Kit</FooterLink>
               <FooterLink href="https://docs.google.com/forms/d/e/1FAIpQLSeE-SrnsbjniO7I0BkdHourNdQYO_MKaYhKa6iQjN63_eubBg/viewform">
                 Newsletter
               </FooterLink>
