@@ -104,7 +104,7 @@ export default function Index() {
       </div>
       <ul className="mb-16 md:mb-12 text-lg">
         <li className="mb-1">
-          Chelsea Limboy, DFW Urbanistas (Now with Dallas Urbanists),{" "}
+          Chelsea Limboy, DFW Urbanistas,{" "}
           <u>
             <a href="mailto:chelsea@dallasurbanists.org" target="_blank">
               Email
