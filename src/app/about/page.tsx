@@ -56,7 +56,7 @@ export default function Index() {
           </u>
         </li>
         <li className="mb-1">
-          Muhilian, Community Outreach Chair,{" "}
+          Muhilian Selvaa, Community Outreach Chair,{" "}
           <u>
             <a
               href="mailto:community-outreach@ridewithdata.org"
@@ -104,7 +104,7 @@ export default function Index() {
       </div>
       <ul className="mb-16 md:mb-12 text-lg">
         <li className="mb-1">
-          Chelsea Limboy, DFW Urbanistas,{" "}
+          Chelsea Limboy, DFW Urbanistas (Now with Dallas Urbanists),{" "}
           <u>
             <a href="mailto:chelsea@dallasurbanists.org" target="_blank">
               Email
